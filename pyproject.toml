@@ -1,7 +1,7 @@
 [project]
 name = "generadorimagenes"
 version = "0.1.0"
-description = "Add your description here"
+description = "Texto a imagen en CPU con SD-Turbo"
 readme = "README.md"
 authors = [
     { name = "Gativiri", email = "jwagnerpenagos@gmail.com" }

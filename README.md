@@ -1,4 +1,4 @@
-# Generador de Imágenes
+# ⚡ SD-Turbo: generador de imágenes en CPU
 
 Generador de imágenes a partir de texto (*text-to-image*) usando el modelo [`stabilityai/sd-turbo`](https://huggingface.co/stabilityai/sd-turbo) con la librería `diffusers` de Hugging Face. El programa se ejecuta en CPU.
 
@@ -45,12 +45,3 @@ low quality, blurry, distorted, text, watermark, extra fingers, deformed, mutate
 a single floating island centered in the sky above a sea of clouds, one giant ancient tree, green forest, white stone ruins, waterfalls falling into mist, soft golden sunset light, fantasy concept art, detailed, cinematic wide shot
 ```
 
-### Bob Esponja
-
-![Bob Esponja](src/SpongeBob.png)
-
-**Prompt:**
-
-```text
-SpongeBob SquarePants standing on the sandy ocean floor of Bikini Bottom, big smile, cartoon style, bright colors, underwater with bubbles, coral and seaweed in the background, centered, full body
-```
